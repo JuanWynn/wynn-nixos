@@ -7,7 +7,7 @@
     signing = {
       format = "ssh";
       key = "/home/${username}/.ssh/id_ed25519.pub";
-      signByDefault = true;
+      signByDefault = false;
     };
 
     settings = {

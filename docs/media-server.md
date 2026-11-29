@@ -36,8 +36,30 @@ The web interfaces bind to localhost:
 | Jellyfin | `127.0.0.1:8096` |
 
 qBittorrent also publishes TCP and UDP port `6881` on host interfaces for
-incoming peer connections. The NixOS firewall is not opened by this module;
-inbound access may also depend on the router and network.
+incoming peer connections only when the optional torrent override is active.
+The default stack does not publish port `6881`, so it stays closed on the host.
+
+From the repository root, enable incoming torrent connections while
+qBittorrent is running with the optional override:
+
+```sh
+podman-compose \
+  -f modules/multimedia/compose.yaml \
+  -f modules/multimedia/compose.torrents.yaml \
+  up -d qbittorrent
+```
+
+To close the port again, stop qBittorrent:
+
+```sh
+podman-compose \
+  -f modules/multimedia/compose.yaml \
+  -f modules/multimedia/compose.torrents.yaml \
+  stop qbittorrent
+```
+
+The NixOS firewall is not opened by this module; inbound access may also depend
+on the router and network.
 
 Check startup logs with:
 

@@ -20,9 +20,6 @@ services:
       - /mnt/data/media:/data
     ports:
       - "127.0.0.1:8080:8080"
-      # BitTorrent peer traffic needs a host-reachable listening port.
-      - "6881:6881"
-      - "6881:6881/udp"
     networks:
       - media-net
 

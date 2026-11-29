@@ -8,6 +8,10 @@ _:
     dedicatedServer.openFirewall = true;
   };
 
+  # Steam launch options that wrap games with `gamescope` need this executable
+  # in the system environment (for example, `nvidia-offload gamescope ...`).
+  programs.gamescope.enable = true;
+
   # Steam hardware support
   hardware.steam-hardware.enable = true;
 

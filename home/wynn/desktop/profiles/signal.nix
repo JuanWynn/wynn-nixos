@@ -35,7 +35,7 @@ _:
           position = "left";
           thickness = 52;
           margin_ends = 100;
-          margin_edge = 8;
+          margin_edge = 0;
           background_opacity = 0.78;
           compositor_blur = true;
           radius = 16;
@@ -71,10 +71,10 @@ _:
         magnification = true;
         magnification_scale = 1.35;
         radius = 16;
-        margin_edge = 8;
+        margin_edge = 0;
         show_running = true;
         show_dots = true;
-        reserve_space = false;
+        reserve_space = true;
       };
 
       shell = {
