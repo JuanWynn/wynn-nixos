@@ -4,6 +4,7 @@
   imports = [
     ./hardware-configuration.nix
     ./storage.nix
+    ./nix-build.nix
   ];
 
   networking.hostName = "nixos";
