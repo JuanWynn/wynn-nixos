@@ -108,7 +108,10 @@ in
     powerOnBoot = true;
   };
 
-  fonts.packages = [ spaceGrotesk ];
+  fonts.packages = [
+    spaceGrotesk
+    pkgs.nerd-fonts.jetbrains-mono
+  ];
 
   # System-wide packages.
   environment.systemPackages = with pkgs; [

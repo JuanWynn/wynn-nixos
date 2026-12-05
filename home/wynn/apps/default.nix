@@ -50,11 +50,37 @@ in
       playerctl
       brightnessctl
 
+      #ricing show off stuff xd
+      hyfetch
+      cava
+      cmatrix
+      cbonsai
+      asciiquarium-transparent
+      tty-clock
+      pipes
+      aalib
+      lolcat
+      tmux
+      pokeget-rs
+      pokemon-colorscripts
+
       # Editors and development
       nano
       neovim
       vscode
       gitkraken
+      gcc
+      tree-sitter
+      nil
+
+      (python3.withPackages (
+        ps: with ps; [
+          numpy
+          onnxruntime
+          pillow
+          pip
+        ]
+      ))
 
       # Desktop and file management
       kdePackages.dolphin
@@ -86,6 +112,13 @@ in
       # Audio
       pulseaudio
       qpwgraph
+
+      #VST
+      surge-xt
+      qsynth
+      fluidsynth
+      sfizz
+      vital
 
       # Compression
       unzip
