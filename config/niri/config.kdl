@@ -10,6 +10,7 @@ workspace "5: GAMING"
 
 spawn-at-startup "kitty"
 spawn-at-startup "@POLKIT_AGENT@"
+spawn-at-startup "firefox" "--new-window" "https://tracker.draklif.com/"
 // Input device configuration.
 // Find the full list of options on the wiki:
 // https://niri-wm.github.io/niri/Configuration:-Input
