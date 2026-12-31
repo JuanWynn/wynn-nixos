@@ -34,6 +34,19 @@ in
     description = "Whether gaming emulators are installed in this profile.";
   };
 
+  config.programs.btop = {
+    enable = true;
+    package = pkgs.btop-cuda;
+
+    settings = {
+      color_theme = "TTY";
+      theme_background = false;
+      vim_keys = true;
+      update_ms = 1000;
+      clock_format = "%I %M %p";
+    };
+  };
+
   config.home.packages =
     (with pkgs; [
       # System utilities
@@ -42,7 +55,6 @@ in
       fastfetch
       pciutils
       mesa-demos
-      btop
       ripgrep
       fd
       fzf
@@ -89,6 +101,7 @@ in
       kdePackages.gwenview
       yazi
       yacreader
+      qbittorrent
 
       # Office
       libreoffice-qt
@@ -105,9 +118,11 @@ in
       davinciResolveNvidia
       ffmpeg
       imagemagick
+      lumafly
 
       # Communication
       vesktop
+      parsec-bin
 
       # Audio
       pulseaudio

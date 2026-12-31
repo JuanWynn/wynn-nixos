@@ -105,6 +105,13 @@ _:
         action = "lock";
       };
 
+      idle.behavior.screen-off = {
+        enabled = true;
+        timeout = 0;
+        locked_timeout = 300;
+        action = "screen-off";
+      };
+
       wallpaper = {
         enabled = true;
         fill_mode = "crop";
